@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>匈牙利文化常识考试 · 双语学习平台</title>
+<meta name="description" content="匈牙利文化知识考试（Magyar kulturális ismereti vizsga）中匈双语互动学习与模拟考试平台：155道题库、50张词汇卡、6大主题学习资料、在线词典。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand" onclick="App.go('home')" role="button" tabindex="0">
+    <span class="flag" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="brand-text"><strong>Magyarvizsga</strong><small>匈牙利文化常识考试</small></span>
+  </div>
+  <div class="top-actions">
+    <div class="lang-switch" role="group" aria-label="显示语言">
+      <button data-lang="both" class="active" onclick="App.setLang('both')">双语</button>
+      <button data-lang="zh" onclick="App.setLang('zh')">中文</button>
+      <button data-lang="hu" onclick="App.setLang('hu')">匈语</button>
+    </div>
+    <button class="icon-btn" id="themeBtn" onclick="App.toggleTheme()" title="切换深浅色" aria-label="切换深浅色">◐</button>
+  </div>
+</header>
+
+<nav class="tabbar" id="tabbar" aria-label="主导航">
+  <button data-page="home" class="active"><span>🏠</span>首页</button>
+  <button data-page="practice"><span>✏️</span>分类练习</button>
+  <button data-page="exam"><span>📝</span>模拟考试</button>
+  <button data-page="vocab"><span>🃏</span>词汇卡</button>
+  <button data-page="study"><span>📚</span>学习资料</button>
+  <button data-page="dict"><span>🔤</span>词典翻译</button>
+  <button data-page="guide"><span>ℹ️</span>考试指南</button>
+  <button data-page="mistakes"><span>⭐</span>错题本</button>
+</nav>
+
+<main id="app"></main>
+
+<footer class="footer">
+  <span>资料来源：明德事务所考试题汇总、官方2026年学习资料及常识考试必读</span>
+  <span>学习工具 · 非正式考试报名渠道</span>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="wordpopup" class="wordpopup" hidden></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
